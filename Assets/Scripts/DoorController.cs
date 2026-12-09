@@ -1,17 +1,23 @@
-
 using UnityEngine;
 
 public class DoorController : MonoBehaviour
 {
-    private bool isOpen = false;
+    [SerializeField] private Sprite openSprite;
+    private bool isOpen;
 
     public void Open()
     {
         if (isOpen) return;
-
         isOpen = true;
 
-        Debug.Log("Door opened!");
+        SpriteRenderer renderer = GetComponent<SpriteRenderer>();
+        if (openSprite != null && renderer != null)
+        {
+            renderer.sprite = openSprite;
+            Collider2D doorCollider = GetComponent<Collider2D>();
+            if (doorCollider != null) doorCollider.enabled = false;
+            return;
+        }
 
         gameObject.SetActive(false);
     }

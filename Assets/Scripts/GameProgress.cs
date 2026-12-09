@@ -33,6 +33,11 @@ public static class GameProgress
         return true;
     }
 
+    public static void ResetForNewGame()
+    {
+        collectedParts.Clear();
+        OnPartsChanged?.Invoke(0);
+    }
     [RuntimeInitializeOnLoadMethod(
         RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetProgress()
@@ -41,3 +46,4 @@ public static class GameProgress
         OnPartsChanged = null;
     }
 }
+

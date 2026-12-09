@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class GeneratorPart : Interactable
@@ -14,7 +13,7 @@ public class GeneratorPart : Interactable
     {
         if (GameProgress.HasPart(partId))
         {
-            if (exitDoor != null)
+            if (GameProgress.PartsCount >= GameProgress.RequiredParts && exitDoor != null)
                 exitDoor.Open();
 
             gameObject.SetActive(false);
@@ -24,10 +23,9 @@ public class GeneratorPart : Interactable
     public override void Interact()
     {
         bool collected = GameProgress.CollectPart(partId);
-
         if (!collected) return;
 
-        if (exitDoor != null)
+        if (GameProgress.PartsCount >= GameProgress.RequiredParts && exitDoor != null)
             exitDoor.Open();
 
         gameObject.SetActive(false);

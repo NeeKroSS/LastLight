@@ -1,17 +1,16 @@
-
 using UnityEngine;
 
 public class SwitchInteractable : Interactable
 {
     [Header("Switch Settings")]
     [SerializeField] private DoorController targetDoor;
+    [SerializeField] private Sprite activeSprite;
 
-    private bool isActivated = false;
+    private bool isActivated;
 
     public override void Interact()
     {
         if (isActivated) return;
-
         if (targetDoor == null)
         {
             Debug.LogWarning("Target Door is missing!");
@@ -19,13 +18,14 @@ public class SwitchInteractable : Interactable
         }
 
         isActivated = true;
-
         targetDoor.Open();
 
         SpriteRenderer sprite = GetComponent<SpriteRenderer>();
-
         if (sprite != null)
-            sprite.color = Color.green;
+        {
+            if (activeSprite != null) sprite.sprite = activeSprite;
+            else sprite.color = new Color(0.55f, 1f, 0.72f, 1f);
+        }
 
         Debug.Log("Switch activated!");
     }
