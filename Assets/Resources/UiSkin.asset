@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6de58ac90262c3a4a956bee663355912, type: 3}
+  m_Name: UiSkin
+  m_EditorClassIdentifier: Assembly-CSharp::UiSkin
+  fontAsset: {fileID: 11400000, guid: 35bb7fae88be34d4aa4caacc1995384a, type: 2}
+  pixelFont: {fileID: 12800000, guid: d016a3edeea54d54198fa2b482bf381a, type: 3}
+  panel: {fileID: 21300000, guid: 29924300f7e2d97488e903cb72b4251e, type: 3}
+  panelDanger: {fileID: 21300000, guid: 65012f57d551a8c4fa693a1c8cf5327b, type: 3}
+  button: {fileID: 21300000, guid: 334b821f18a24b94ea009f6bcb592afb, type: 3}
+  buttonSelected: {fileID: 21300000, guid: c244e1656a808534dbbffa60098e0ebe, type: 3}
+  buttonPressed: {fileID: 21300000, guid: bbaa13ffde6222149b2d85c241a3bbf9, type: 3}
+  slot: {fileID: 21300000, guid: 362fb69220b3b474585aba9f7db50ff5, type: 3}
+  keycap: {fileID: 21300000, guid: c93f442b73f40b2489895f59b86d814c, type: 3}
+  barFill: {fileID: 21300000, guid: 9464c8f2505a20f4fb031cc0765c8d41, type: 3}
+  menuBackground: {fileID: -3875407854014120374, guid: c45017f1053f5394a87b992fe019164d, type: 3}
+  partIcons:
+  - {fileID: 21300000, guid: d6d50410fc57b8642b46fa18022703ee, type: 3}
+  - {fileID: 21300000, guid: 65cbc946f1b0efb40a1be9111a5abd31, type: 3}
+  - {fileID: 21300000, guid: 77b6cf0e40c6adb45b8cdee414e3ec32, type: 3}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d8f5fec3b9575d4283842a6db5f6e03, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: Assembly-CSharp::GameBalance
+  maxEnergy: 100
+  drainPerSecond: 1.5
+  lowBatteryThreshold: 0.25
+  energyCellAmount: 25
+  spikeDamage: 15
+  enemyDamage: 20
+  machineDamage: 25
+  invulnerabilityTime: 1
+  knockback: {x: 6, y: 7}
+  knockbackControlLock: 0.25
+  enemyPatrolSpeed: 2
+  gameOverDelay: 0.8
